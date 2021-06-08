@@ -1,36 +1,36 @@
-## Overview
-### Player Mode
+## 6.1 Overview
+### 6.1.1 Player Mode
 
-## Screen Mockup(s)
+## 6.2 Screen Mockup(s)
 
-## Formal Elements
-### Players
+## 6.3 Formal Elements
+### 6.3.1 Players
 
-### Objectives
+### 6.3.2 Objectives
 
-### Procedures
+### 6.3.3 Procedures
 
-### Rules
+### 6.3.4 Rules
 
-### Resources
+### 6.3.5 Resources
 
-### Conflict
+### 6.3.6 Conflict
 
-### Boundaries
+### 6.3.7 Boundaries
 
-### Outcome
+### 6.3.8 Outcome
 
-## Controls
+## 6.4 Controls
 
-## Levels
+## 6.5 Levels
 
-## Flowchart
+## 6.6 Flowchart
 
-## Editor
+## 6.7 Editor
 
-## Characters
+## 6.8 Characters
 
-## Story
+## 6.9 Story
 
-## Game World
+## 6.10 Game World
  
