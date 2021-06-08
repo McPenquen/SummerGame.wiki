@@ -1,1 +1,1 @@
-This is a 2D multiplayer platform game. Two players are connected via a bond and have to navigate from a start location to a finish line overcoming a series of obstacles.
+This is a 2D multiplayer platform game. Two players are connected via a bond and have to navigate from a start location to a finish line overcoming a series of obstacles. Furthermore, the players will be chased so they have to move quickly, except for puzzle-oriented segments that give the players more time. 
