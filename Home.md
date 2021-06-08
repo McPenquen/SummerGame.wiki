@@ -1,1 +1,2 @@
-Welcome to the SummerGame wiki!
+## ?? GAME NAME ??
+Welcome to the ???'s Game Design Document
