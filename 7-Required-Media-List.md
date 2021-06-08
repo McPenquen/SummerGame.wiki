@@ -1,12 +1,12 @@
-## User Interface Assets
+## 7.1 User Interface Assets
 
-## Environment Assets
+## 7.2 Environment Assets
 
-## Character-based Assets
+## 7.3 Character-based Assets
 
-## Animation Assets
+## 7.4 Animation Assets
 
-## Music Assets
+## 7.5 Music Assets
 
-## Sound Effect Assets
+## 7.6 Sound Effect Assets
 
