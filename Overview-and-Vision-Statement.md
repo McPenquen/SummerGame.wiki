@@ -1,0 +1,1 @@
+This is a 2D multiplayer platform game. Two players are connected via a bond and have to navigate from a start location to a finish line overcoming a series of obstacles.
